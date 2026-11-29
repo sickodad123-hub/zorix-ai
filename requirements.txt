@@ -1,0 +1,5 @@
+flet
+flet-audio
+gtts
+wikipedia
+google-genai
