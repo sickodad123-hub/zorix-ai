@@ -208,7 +208,8 @@ def run_zorix(page: ft.Page):
             ],
             alignment=ft.MainAxisAlignment.SPACE_BETWEEN,
         ),
-        padding=ft.padding.only(bottom=10),
+                padding=ft.Padding(bottom=10),
+        
     )
 
     page.add(
