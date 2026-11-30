@@ -27,8 +27,8 @@ jobs:
       - name: Setup Flutter
         uses: subosito/flutter-action@v2
         with:
+          flutter-version: '3.47.9'
           channel: 'stable'
-          cache: true
 
       - name: Install Flet & Dependencies
         run: |
@@ -37,7 +37,7 @@ jobs:
           if [ -f requirements.txt ]; then pip install -r requirements.txt; fi
 
       - name: Build Android APK
-        run: flet build apk --project zorix_ai --product "Zorix AI"
+        run: echo "y" | flet build apk --project zorix_ai --product "Zorix AI"
 
       - name: Upload APK Artifact
         uses: actions/upload-artifact@v4
